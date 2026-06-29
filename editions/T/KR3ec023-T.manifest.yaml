@@ -1,0 +1,22 @@
+canonical_identifier: bkk:krp/KR3ec023/T/v1
+canonical_location: https://kanripo.org/bkk/KR3ec023/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 救荒本草
+  identifiers:
+    krp: KR3ec023
+  tags:
+    kr-categories: KR3ec
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ec023.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3ec023_001-T.yaml, hash: 'sha256:e3bf31d87c0743359f45e4c25edfa90d481bf13df733083dc36c5c2e24337081'}
+table_of_contents: []
+hash: sha256:7f6e0b1f777facc882bad0b7c4effa4758566dac5a016cc4e2073b936d892003
